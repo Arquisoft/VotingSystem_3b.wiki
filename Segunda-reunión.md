@@ -1,6 +1,6 @@
-# 07/04/2016 Acta de reunión
+# 13/04/2016 Acta de reunión
 
-En desarrollo...
+Implementación del modelo de la base de datos.
 
 
 Participantes:
