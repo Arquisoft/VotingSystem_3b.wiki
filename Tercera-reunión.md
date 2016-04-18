@@ -1,4 +1,4 @@
-# 13/04/2016 Acta de reunión
+# 18/04/2016 Acta de reunión
 
 Implementación de la configuración de la votación.
 
